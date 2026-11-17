@@ -1,4 +1,4 @@
-import type { UnknownRecord } from "type-fest";
+import type { JsonValue, UnknownRecord } from "type-fest";
 
 export type BaseErrorMeta = UnknownRecord | null;
 
@@ -9,5 +9,14 @@ export interface BaseErrorType<
 > extends Error {
   cause: TCause;
   code: TCode;
+  meta: TMeta;
+}
+
+export interface FlatError<
+  TCode extends string,
+  TMeta extends JsonValue = null,
+> {
+  code: TCode;
+  message: string;
   meta: TMeta;
 }
