@@ -13,7 +13,7 @@ export interface BaseErrorType<
 }
 
 export interface FlatError<
-  TCode extends string,
+  TCode extends string = string,
   TMeta extends JsonValue = null,
 > {
   code: TCode;
