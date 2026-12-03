@@ -27,3 +27,5 @@ export abstract class BaseError<
     this.meta = meta;
   }
 }
+
+export type AnyBaseError = BaseError<string, unknown, BaseErrorMeta>;
