@@ -28,16 +28,16 @@
   },
   "devDependencies": {
     "@arethetypeswrong/core": "0.18.5",
-    "@oxc-node/cli": "1.0.2",
-    "@types/node": "26.6.6",
-    "oxfmt": "0.78.0",
-    "oxlint": "1.93.0",
-    "oxlint-tsgolint": "7.0.2007",
+    "@oxc-node/cli": "1.0.3",
+    "@types/node": "26.6.11",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
+    "oxlint-tsgolint": "7.0.2009",
     "publint": "0.3.25",
     "tsdown": "0.23.7",
-    "type-fest": "6.0.0",
+    "type-fest": "6.0.3",
     "typescript": "7.1.0-beta",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   },
   "peerDependencies": {
     "type-fest": "^6.0.0"
