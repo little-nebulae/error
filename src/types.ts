@@ -20,3 +20,4 @@ export interface FlatError<
   message: string;
   meta: TMeta;
 }
+export type AnyFlatError = FlatError<string, JsonValue>;
